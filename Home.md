@@ -1,13 +1,12 @@
-# Welcome to Workspace
+# 🤖 Workspace – Prefix-Based Discord Bot Framework
 
-**Workspace** is a lightweight prefix-based Discord bot framework using [discord.js](https://discord.js.org).
+**Workspace** is a simple, scalable, and class-based Discord bot framework that uses traditional **prefix commands**.
 
-- 🧩 Modular command & event structure
-- 🛠 Customizable client class
-- ⚡ Fast startup, no slash command setup needed
+> Powered by [discord.js](https://discord.js.org) • Zero slash setup • Built for modular bots
 
-## Install
+---
+
+## 📦 Install
 
 ```bash
 npm install workspace discord.js dotenv
-```
