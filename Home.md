@@ -10,9 +10,8 @@
 
 ```bash
 npm install workspace discord.js dotenv
+```
 
-
----
 
 ### **2. Getting Started**
 ```markdown
